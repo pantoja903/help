@@ -1,0 +1,133 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+text-align:center;
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+transition:0.4s;
+}
+
+/* modo claro */
+
+body.light{
+background:#f4f4f4;
+color:#111;
+}
+
+/* modo escuro */
+
+body.dark{
+background:#121212;
+color:white;
+}
+
+button{
+padding:10px 20px;
+margin:15px;
+cursor:pointer;
+border:none;
+border-radius:8px;
+font-size:16px;
+}
+
+/* relógios */
+
+.relogios{
+display:flex;
+justify-content:center;
+align-items:center;
+height:300px;
+}
+
+/* relógio analógico */
+
+.clock{
+width:220px;
+height:220px;
+border:8px solid #444;
+border-radius:50%;
+position:relative;
+background:white;
+}
+
+/* números */
+
+.numero{
+position:absolute;
+font-size:18px;
+font-weight:bold;
+}
+
+.n12{top:5px; left:50%; transform:translateX(-50%);}
+.n3{right:5px; top:50%; transform:translateY(-50%);}
+.n6{bottom:5px; left:50%; transform:translateX(-50%);}
+.n9{left:5px; top:50%; transform:translateY(-50%);}
+
+.n1{top:20px; right:45px;}
+.n2{top:45px; right:20px;}
+.n4{bottom:45px; right:20px;}
+.n5{bottom:20px; right:45px;}
+
+.n7{bottom:20px; left:45px;}
+.n8{bottom:45px; left:20px;}
+.n10{top:45px; left:20px;}
+.n11{top:20px; left:45px;}
+
+/* ponteiros */
+
+.ponteiro{
+position:absolute;
+width:50%;
+height:4px;
+background:black;
+top:50%;
+transform-origin:100%;
+transform:rotate(90deg);
+}
+
+.hora{
+height:6px;
+}
+
+.minuto{
+height:4px;
+}
+
+.segundo{
+background:red;
+height:2px;
+}
+
+/* relógio digital */
+
+.digital{
+font-size:50px;
+background:#333;
+color:#00ffff;
+padding:20px 40px;
+border-radius:10px;
+display:none;
+}
+
+/* modo escuro ajustes */
+
+body.dark .clock{
+background:#222;
+border-color:#aaa;
+}
+
+body.dark .ponteiro{
+background:white;
+}
+
+body.dark .segundo{
+background:#ff4444;
+}
